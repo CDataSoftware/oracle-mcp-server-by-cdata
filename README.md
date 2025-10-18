@@ -1,9 +1,9 @@
 # oracle-mcp-server-by-cdata
 CData's Model Context Protocol (MCP) Server for Oracle
 
-:heavy_exclamation_mark: This project builds a read-only MCP server. For full read, write, update, delete, and action capabilities and a simplified setup, check out our free [CData MCP Server for Oracle (beta)](https://www.cdata.com/download/download.aspx?sku=SOZM-V&type=beta). 
+:heavy_exclamation_mark: This project builds a local, read-only MCP server. For fully remote MCP access, check out the first managed MCP platform: [CData Connect AI](https://www.cdata.com/ai/). For locally hosted, full read, write, update, delete, and action capabilities and a simplified setup, check out our free [CData MCP Server for Oracle](https://www.cdata.com/drivers/oracledb/download/mcp/).
 ## Purpose
-We created this read-only MCP Server to allow LLMs (like Claude Desktop) to query live data Oracle supported by the [CData JDBC Driver for Oracle](https://www.cdata.com/drivers/oracledb/jdbc).
+We created this read-only MCP Server to allow LLMs (like Claude Desktop) to query live data Oracle supported by the [CData JDBC Driver for Oracle](https://www.cdata.com/drivers/oracledb/jdbc/).
 
 CData JDBC Driver connects to Oracle by exposing them as relational SQL models.
 
@@ -20,7 +20,7 @@ This server wraps that driver and makes Oracle data available through a simple M
       mvn clean install
       ``` 
       This creates the JAR file: CDataMCP-jar-with-dependencies.jar
-2. Download and install the CData JDBC Driver for {source}: [https://www.cdata.com/drivers/oracledb/download/jdbc](https://www.cdata.com/drivers/oracledb/download/jdbc)
+2. Download and install the CData JDBC Driver for {source}: [https://www.cdata.com/drivers/oracledb/download/jdbc](https://www.cdata.com/drivers/oracledb/download/jdbc/)
 3. License the CData JDBC Driver:
     * Navigate to the `lib` folder in the installation directory, typically:
         * (Windows) `C:\Program Files\CData\CData JDBC Driver for Oracle\`
